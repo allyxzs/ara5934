@@ -1,0 +1,33 @@
+{
+ "n": 5934,
+ "name": "Fairs & Selling the Harvest Curator",
+ "function": "Record of customers and farm orders",
+ "palette": "#f4a261",
+ "layout": "dial",
+ "port": 59340,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fair and sales tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 46 l8-24 h60 l8 24 M22 46 a10 10 0 0 0 20 0 a10 10 0 0 0 18 0 a10 10 0 0 0 18 0 a10 10 0 0 0 20 0 M30 62 v38 M90 62 v38 M30 82 h60\" fill=\"none\" stroke=\"#f4a261\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
