@@ -1,0 +1,10 @@
+name: ara5934
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fairs & Selling the Harvest Curator — Record of customers and farm orders (ARA 5934, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5934:
+    main: src/main.cr
